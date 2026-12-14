@@ -13,7 +13,8 @@
   "dependencies": {
     "axios": "latest",
     "dotenv": "latest",
-    "express": "latest"
+    "express": "latest",
+    "adm-zip":"latest"
   },
   "engines": {
     "node": ">=14"
